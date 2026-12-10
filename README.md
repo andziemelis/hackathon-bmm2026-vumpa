@@ -40,7 +40,7 @@ Claude (wrote the code), GitHub, GitHub Pages
 
 ## Good to know
 
-- Half Past coffee is an invented brand, and the example report uses invented numbers.
+- Mirvalo and Tanskio are invented brands, and the example report uses invented numbers.
 - Sign-in is a demo. No real account is created.
 - Votes, comments and uploaded ads are saved only on the device that made them.
 
