@@ -35,7 +35,7 @@ Claude (wrote the code), GitHub, GitHub Pages
 
 - Builder: Andrius
 - Product lead: Ugnius and Evita
-- Researcher: Patrcija and Vega
+- Researcher: Patricija and Vega
 - Tester and video lead: Matas
 
 ## Good to know
