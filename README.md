@@ -33,10 +33,10 @@ Claude (wrote the code), GitHub, GitHub Pages
 
 ## Team
 
-- Builder: FIRST NAME
-- Product lead: FIRST NAME
-- Researcher: FIRST NAME
-- Tester and video lead: FIRST NAME
+- Builder: Andrius
+- Product lead: Ugnius and Evita
+- Researcher: Patrcija and Vega
+- Tester and video lead: Matas
 
 ## Good to know
 
